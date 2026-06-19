@@ -1,0 +1,9 @@
+{
+  "total_records": 4,
+  "avg_salary": 42500.0,
+  "departments": {
+    "engineering": 2,
+    "finance": 1,
+    "hr": 1
+  }
+}

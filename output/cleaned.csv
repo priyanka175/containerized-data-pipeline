@@ -1,0 +1,5 @@
+id,name,age,salary,department,salary_band
+1,Alice,30.0,100000.0,engineering,high
+2,Bob,30.0,0.0,finance,low
+3,Charlie,25.0,70000.0,engineering,medium
+4,David,40.0,0.0,hr,low
